@@ -1,3 +1,5 @@
+<div align="center">
+
 # ویکی SoroushTechCraft Sentinel
 
 [فارسی](Home-fa) · [English](Home) · [Русский](Home-ru)
@@ -17,3 +19,5 @@ MVP فعلی شامل Telegram polling، کنترل مدیران، اخطار، 
 هوش مصنوعی، CAPTCHA، داشبورد وب، افزونه‌ها و اتوماسیون پیشرفته هنوز پیاده‌سازی نشده‌اند و در نقشه راه قرار دارند.
 
 [مخزن GitHub](https://github.com/soroushtechcraft/SoroushTechCraft-Sentinel) · [گزارش مشکل](https://github.com/soroushtechcraft/SoroushTechCraft-Sentinel/issues)
+
+</div>
